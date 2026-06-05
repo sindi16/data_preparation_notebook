@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Dataset / ML data (IMPORTANT)
+data/
+*.csv
+*.json
+*.npy
+*.pkl
+*.h5
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Flask cache
+instance/
+
+# pytest
+.pytest_cache/

@@ -1,0 +1,373 @@
+:root,
+[data-theme="light"] {
+  --bg: #fbf7f3;
+  --surface: #fffdfa;
+  --surface-2: #fff0e7;
+  --text: #241913;
+  --muted: #7d685d;
+  --border: #e7d8ce;
+  --primary: #db5c43;
+  --primary-hover: #c44a31;
+  --shadow: 0 18px 45px rgba(76, 35, 20, 0.08);
+}
+
+[data-theme="dark"] {
+  --bg: #171311;
+  --surface: #221c18;
+  --surface-2: #2d241f;
+  --text: #f2e8e1;
+  --muted: #bea89b;
+  --border: #433730;
+  --primary: #f07157;
+  --primary-hover: #ff8a73;
+  --shadow: 0 18px 45px rgba(0, 0, 0, 0.3);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+
+.container {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(10px);
+  background: rgba(251, 247, 243, 0.86);
+  border-bottom: 1px solid var(--border);
+}
+[data-theme="dark"] .site-header { background: rgba(23, 19, 17, 0.86); }
+
+.nav-wrap,
+.nav-links,
+.hero-actions,
+.footer-links,
+.prompt-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-wrap {
+  min-height: 76px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 700;
+}
+
+.brand-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 2.7rem;
+  height: 2.7rem;
+  border-radius: 0.9rem;
+  background: linear-gradient(135deg, var(--primary), #f39b5f);
+  color: white;
+}
+
+.brand-name,
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+.nav-links a {
+  color: var(--muted);
+}
+.nav-links a:hover { color: var(--text); }
+
+.theme-toggle,
+.btn {
+  border-radius: 999px;
+  border: none;
+}
+
+.theme-toggle {
+  width: 2.7rem;
+  height: 2.7rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+}
+
+.hero,
+.section,
+.site-footer {
+  padding: clamp(3rem, 7vw, 6rem) 0;
+}
+
+.hero-grid,
+.two-col,
+.assistant-wrap {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.eyebrow {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--primary);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+h1 {
+  font-size: clamp(2.7rem, 5vw, 4.8rem);
+  line-height: 1.05;
+  margin: 1rem 0;
+  max-width: 11ch;
+}
+
+h2 {
+  font-size: clamp(2rem, 3vw, 3rem);
+  line-height: 1.1;
+  margin: 1rem 0;
+}
+
+.hero-text,
+.section-head p,
+.recipe-card p,
+.tips-box,
+.assistant-copy p,
+.site-footer p,
+.footer-links a {
+  color: var(--muted);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.9rem 1.35rem;
+  font-weight: 600;
+  transition: 0.18s ease;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+}
+.btn-primary:hover { background: var(--primary-hover); }
+
+.btn-secondary {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.hero-card,
+.recipe-card,
+.tips-box,
+.chat-shell {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.hero-card {
+  border-radius: 1.8rem;
+  overflow: hidden;
+}
+
+.hero-card-top {
+  display: flex;
+  gap: 0.45rem;
+  padding: 1rem;
+  background: var(--surface-2);
+}
+
+.hero-card-top span {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 999px;
+  background: rgba(219, 92, 67, 0.4);
+}
+
+.hero-card-body {
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.bubble,
+.chat-message {
+  padding: 0.95rem 1rem;
+  border-radius: 1.15rem;
+  max-width: 82%;
+}
+
+.user,
+.user-message {
+  align-self: flex-end;
+  margin-left: auto;
+  background: var(--primary);
+  color: white;
+  border-bottom-right-radius: 0.35rem;
+}
+
+.bot,
+.bot-message {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-bottom-left-radius: 0.35rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.recipe-card,
+.tips-box {
+  border-radius: 1.4rem;
+  padding: 1.5rem;
+}
+
+.recipe-emoji {
+  font-size: 1.8rem;
+  display: inline-block;
+  margin-bottom: 0.75rem;
+}
+
+.alt-section {
+  background: rgba(255, 240, 231, 0.42);
+  border-block: 1px solid var(--border);
+}
+[data-theme="dark"] .alt-section {
+  background: rgba(45, 36, 31, 0.45);
+}
+
+.tips-box ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.prompt-buttons {
+  flex-wrap: wrap;
+}
+
+.prompt-btn {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 0.75rem 1rem;
+}
+
+.chat-shell {
+  border-radius: 1.8rem;
+  overflow: hidden;
+}
+
+.chat-header {
+  background: linear-gradient(135deg, var(--primary), #ef8b4c);
+  color: white;
+  padding: 1.2rem 1.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chat-header h3,
+.chat-label { margin: 0; }
+.chat-label { opacity: 0.9; font-size: 0.85rem; }
+.status {
+  background: rgba(255,255,255,0.18);
+  padding: 0.45rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+}
+
+.chat-messages {
+  min-height: 340px;
+  max-height: 420px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: 1.3rem;
+}
+
+.chat-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.8rem;
+  padding: 1rem 1.2rem 1.2rem;
+  border-top: 1px solid var(--border);
+}
+
+.chat-form input {
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 1rem;
+  background: var(--bg);
+  color: var(--text);
+  outline: none;
+}
+
+.chat-form input:focus {
+  border-color: var(--primary);
+}
+
+.site-footer {
+  border-top: 1px solid var(--border);
+}
+
+.footer-wrap {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.footer-links {
+  flex-direction: column;
+}
+
+@media (max-width: 960px) {
+  .hero-grid,
+  .two-col,
+  .assistant-wrap,
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .nav-wrap,
+  .nav-links,
+  .hero-actions,
+  .footer-wrap,
+  .chat-form {
+    flex-direction: column;
+    display: flex;
+  }
+
+  h1 { max-width: 100%; }
+}

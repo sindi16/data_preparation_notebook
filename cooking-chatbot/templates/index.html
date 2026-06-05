@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CookHelp | Simple Recipe Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand">
+        <span class="brand-icon">🍲</span>
+        <span class="brand-name">CookHelp</span>
+      </a>
+
+    <nav class="nav-links">
+      <a href="#recipes">Categories</a>
+      <a href="#learn">Learn Cooking</a>
+      <a href="#assistant">AI Chef</a>
+    </nav>
+      <button class="theme-toggle" data-theme-toggle aria-label="Switch theme">◐</button>
+    </div>
+  </header>
+
+  <main>
+        <!-- HERO -->
+
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+
+    ```
+    <div class="hero-copy">
+      <p class="eyebrow">AI Cooking Platform</p>
+
+      <h1>Master the Art of Cooking with AI Assistance</h1>
+
+      <p class="hero-text">
+        Cooking is more than preparing food. It is a life skill that builds creativity, confidence, and healthy habits. Learn recipes, techniques, and improve your cooking with the help of AI.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#learn" class="btn btn-primary">Start Learning</a>
+        <a href="#assistant" class="btn btn-secondary">Chat With AI Chef</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="hero-card-top">
+        <span></span><span></span><span></span>
+      </div>
+
+      <div class="hero-card-body">
+        <div class="bubble user">
+          How do I make creamy chicken pasta?
+        </div>
+
+        <div class="bubble bot">
+          Start by sautéing garlic and chicken breast. Add cream, parmesan cheese, and combine with freshly cooked pasta.
+        </div>
+      </div>
+    </div>
+    ```
+
+      </div>
+    </section>
+
+    <!-- RECIPE CATEGORIES -->
+
+    <section class="section" id="recipes">
+      <div class="container">
+
+    ```
+    <div class="section-head">
+      <p class="eyebrow">Recipe Categories</p>
+      <h2>Discover Recipes For Every Occasion</h2>
+    </div>
+
+    <div class="card-grid">
+
+      <article class="recipe-card">
+        <span class="recipe-emoji">🍝</span>
+        <h3>Pasta</h3>
+        <p>Italian classics, spaghetti, lasagna and creamy sauces.</p>
+      </article>
+
+      <article class="recipe-card">
+        <span class="recipe-emoji">🍕</span>
+        <h3>Pizza</h3>
+        <p>Learn dough preparation and baking techniques.</p>
+      </article>
+
+      <article class="recipe-card">
+        <span class="recipe-emoji">🍰</span>
+        <h3>Desserts</h3>
+        <p>Cakes, cookies, cheesecakes and sweet treats.</p>
+      </article>
+
+      <article class="recipe-card">
+        <span class="recipe-emoji">🍲</span>
+        <h3>Traditional Foods</h3>
+        <p>Authentic dishes inspired by cultures worldwide.</p>
+      </article>
+
+      <article class="recipe-card">
+        <span class="recipe-emoji">🥗</span>
+        <h3>Healthy Meals</h3>
+        <p>Balanced meals packed with nutrition.</p>
+      </article>
+
+      <article class="recipe-card">
+        <span class="recipe-emoji">⚡</span>
+        <h3>Quick Recipes</h3>
+        <p>Meals ready in less than 30 minutes.</p>
+      </article>
+
+    </div>
+    ```
+
+      </div>
+    </section>
+
+    <!-- LEARN COOKING -->
+
+    <section class="section alt-section" id="learn">
+      <div class="container two-col">
+
+    ```
+    <div>
+      <p class="eyebrow">Learn Cooking</p>
+
+      <h2>A Beginner's Roadmap To Becoming A Better Cook</h2>
+
+      <p>
+        Learning cooking takes practice and passion. Start simple and improve your skills step by step.
+      </p>
+    </div>
+
+    <div class="tips-box">
+      <h3>4 Week Learning Plan</h3>
+
+      <ul>
+        <li>Week 1: Eggs, rice, pasta, salads</li>
+        <li>Week 2: Chicken recipes, soups, vegetables</li>
+        <li>Week 3: Pizza, sauces, baking basics</li>
+        <li>Week 4: Traditional dishes and advanced techniques</li>
+      </ul>
+    </div>
+    ```
+
+      </div>
+    </section>
+
+    <!-- COOKING TIPS -->
+
+    <section class="section">
+      <div class="container two-col">
+
+    ```
+    <div>
+      <p class="eyebrow">Cooking Tips</p>
+
+      <h2>Simple Habits That Make You A Better Cook</h2>
+    </div>
+
+    <div class="tips-box">
+      <ul>
+        <li>Learn basic knife skills.</li>
+        <li>Read recipes before starting.</li>
+        <li>Prepare ingredients in advance.</li>
+        <li>Taste while cooking.</li>
+        <li>Practice consistently.</li>
+        <li>Understand herbs and spices.</li>
+      </ul>
+    </div>
+    ```
+
+      </div>
+    </section>
+
+
+    <section class="section" id="assistant">
+      <div class="container assistant-wrap">
+        <div class="assistant-copy">
+          <p class="eyebrow">AI Chef Assistant</p>
+
+            <h2>Cook Smarter with AI</h2>
+
+            <p>
+            Your cooking assistant is here to help you discover recipes, learn cooking techniques, explore new flavors, and receive step-by-step instructions for preparing delicious meals with confidence.
+            </p>
+          <div class="prompt-buttons">
+            <button class="prompt-btn" data-prompt="Suggest a quick dinner recipe.">Quick dinner</button>
+            <button class="prompt-btn" data-prompt="What can I cook with eggs and cheese?">Eggs and cheese</button>
+            <button class="prompt-btn" data-prompt="Give me a simple dessert idea.">Dessert idea</button>
+          </div>
+        </div>
+
+        <div class="chat-shell">
+          <div class="chat-header">
+            <div>
+              <p class="chat-label">CookHelp AI</p>
+              <h3>Cooking Assistant</h3>
+            </div>
+            <span class="status">Test mode</span>
+          </div>
+
+          <div class="chat-messages" id="chatMessages">
+            <div class="chat-message bot-message">Hello 👋 Ask me for recipe ideas, ingredient help, or meal suggestions.</div>
+          </div>
+
+          <form class="chat-form" id="chatForm">
+            <input type="text" id="questionInput" placeholder="e.g. What can I make with eggs, potatoes, and onions?" required>
+            <button type="submit" class="btn btn-primary" id="sendBtn">Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <h3>CookHelp AI</h3>
+      <p>
+        CookHelp AI is a modern cooking platform designed to help people learn recipes, improve cooking skills, and discover new food ideas with artificial intelligence.
+      </p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#recipes">Categories</a>
+        <a href="#learn">Learn Cooking</a>
+        <a href="#assistant">AI Chef</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='style.js') }}"></script>
+</body>
+</html>
