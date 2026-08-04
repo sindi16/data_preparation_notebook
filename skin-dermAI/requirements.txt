@@ -1,0 +1,15 @@
+Flask==3.0.3
+Flask-SQLAlchemy==3.1.1
+SQLAlchemy==2.0.36
+Werkzeug==3.0.4
+requests==2.32.3
+sentence-transformers==3.0.1
+faiss-cpu==1.8.0.post1
+numpy>=2.3.0,<3.0.0
+beautifulsoup4==4.12.3
+pandas==2.2.3
+langchain-text-splitters==0.3.2
+opencv-python==4.10.0.84
+Pillow
+rembg==2.0.55
+fal-client
